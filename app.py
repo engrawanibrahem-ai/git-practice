@@ -1,2 +1,2 @@
 print("Hello Git")
-print(" I a, Learning Git and Github")
+print(" I am, Learning Git and Github")
